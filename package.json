@@ -31,12 +31,12 @@
   },
   "dependencies": {
     "@ai-sdk/react": "^4.0.140",
-    "@cloudflare/ai-chat": "^0.12.1",
+    "@cloudflare/ai-chat": "^0.13.0",
     "@cloudflare/kumo": "^2.6.0",
     "@modelcontextprotocol/sdk": "1.30.0",
     "@phosphor-icons/react": "^2.1.10",
     "@streamdown/code": "^2.0.0",
-    "agents": "^0.28.0",
+    "agents": "^0.37.1",
     "ai": "^6.0.303",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^8.0.2",
-    "@cloudflare/vite-plugin": "^1.63.1",
+    "@cloudflare/vite-plugin": "^2.2.0",
     "@rolldown/plugin-babel": "^0.2.3",
     "@tailwindcss/vite": "^4.3.1",
     "@types/node": "^26.6.4",
@@ -62,7 +62,7 @@
     "vitepress": "^1.6.4",
     "vitepress-plugin-mermaid": "^2.0.17",
     "vitest": "^5.0.3",
-    "wrangler": "^4.113.0"
+    "wrangler": "^4.176.0"
   },
   "allowScripts": {
     "core-js-pure@3.49.0": true,
